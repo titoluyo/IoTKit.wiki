@@ -8,4 +8,4 @@
 
 ### Arduino
 ![Arduino+DHT22](https://plot.ly/static/img/workshop/arduino-dht22-temperature-hookup.svg)
-> Credito: https://plot.ly/arduino/dht22-temperature-tutorial/
+__Credito: https://plot.ly/arduino/dht22-temperature-tutorial/
