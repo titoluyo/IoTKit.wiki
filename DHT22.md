@@ -1,5 +1,11 @@
 #Sensor de Temperatura y Humedad
 
-Este es el sensor de temperatura y humedad
+### Datasheet/Especificaciones:
+[DHT Datasheet](https://www.adafruit.com/datasheets/Digital%20humidity%20and%20temperature%20sensor%20AM2302.pdf)
 
-![dht22](https://www.google.com.pe/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0CAQQjBxqFQoTCPH5oN6o98gCFQGJkAod1AYCqA&url=http%3A%2F%2Fbuyhere22.com%2Fimage%2Fcache%2Fdata%2Fproducts%2F235%2F235959%2Fdht22-pinout-800x800.png&bvm=bv.106379543,bs.1,d.Y2I&psig=AFQjCNET0ZH3mI70IGd4Y14EFGOO6gcnJA&ust=1446745376473049)
+### Pinout:
+![dht22](http://www.electroschematics.com/wp-content/uploads/2015/02/DHT22-PinOut.png)
+
+### Arduino
+[Arduino+DHT22](https://plot.ly/static/img/workshop/arduino-dht22-temperature-hookup.svg)
+> Credito: https://plot.ly/arduino/dht22-temperature-tutorial/
