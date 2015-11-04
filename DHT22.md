@@ -7,5 +7,5 @@
 ![dht22](http://www.electroschematics.com/wp-content/uploads/2015/02/DHT22-PinOut.png)
 
 ### Arduino
-[Arduino+DHT22](https://plot.ly/static/img/workshop/arduino-dht22-temperature-hookup.svg)
+![Arduino+DHT22](https://plot.ly/static/img/workshop/arduino-dht22-temperature-hookup.svg)
 > Credito: https://plot.ly/arduino/dht22-temperature-tutorial/
