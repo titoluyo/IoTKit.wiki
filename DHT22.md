@@ -17,3 +17,8 @@ Resistencia: 10K (aunque se puede usar desde 1K)
 ![Arduino+DHT22](https://plot.ly/static/img/workshop/arduino-dht22-temperature-hookup.svg)
 
 _Credito: https://plot.ly/arduino/dht22-temperature-tutorial/_
+
+### Librerías y Ejemplos
+[Arduino DHT Sensor Library](https://github.com/adafruit/DHT-sensor-library)
+
+[RobTillaar - DHTlib](https://github.com/RobTillaart/Arduino/tree/master/libraries/DHTlib) menciondo en [Arduino Playground](http://playground.arduino.cc//Main/DHTLib)
