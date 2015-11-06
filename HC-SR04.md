@@ -10,7 +10,7 @@
 * Output Echo Signal: TTL level signal, proportional to distance
 
 ### Pinout
-![HCSR04](http://www.learningaboutelectronics.com/images/HC-SR04-Ultrasonic-distance-sensor-pinout.png)
+![HCSR04](https://github.com/titoluyo/IoTKit/blob/master/content/images/HC-SR04_Pinout.png)
 
 ### Arduino
 ![Arduino+HCSR04](http://robotics.jcu.io/images/ultrasonic/2wire_ultrasonic.png)
