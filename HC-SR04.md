@@ -14,7 +14,6 @@
 
 ### Arduino
 ![Arduino+HCSR04](http://robotics.jcu.io/images/ultrasonic/2wire_ultrasonic.png)
-_Fuente: http://robotics.jcu.io/blog/2015/03/26/ultrasonic-workshop/_
 
 ### Librerías y ejemplos
 [Ejemplo básico](https://gist.github.com/titoluyo/da632e8ec013c4f76db0)
