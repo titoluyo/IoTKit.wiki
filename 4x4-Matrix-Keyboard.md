@@ -1,5 +1,5 @@
 ### Arduino
-Observar que se usan resistencias
+Observar que se usan resistencias<br/>
 El esquema represanta al codigo usado en este [link](http://www.electrodragon.com/w/Membrane_Switch_Keypad)
 ![4x4MembraneKeypad](https://github.com/titoluyo/IoTKit/blob/master/content/images/4x4MembraneKeypad.jpg)
 
