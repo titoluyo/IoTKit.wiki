@@ -8,5 +8,5 @@ El esquema represanta al codigo usado en este [link](http://www.electrodragon.co
 [Keypad Tutorial](http://playground.arduino.cc/Main/KeypadTutorial)
 
 ### Extras
-[Keypad con I2C](http://bradsduino.blogspot.pe/2013/01/i2c-version-of-using-4x4-universal-16.html)
+[Keypad con I2C](http://bradsduino.blogspot.pe/2013/01/i2c-version-of-using-4x4-universal-16.html)<br/>
 [Keypad y ghosting](http://pcbheaven.com/wikipages/How_Key_Matrices_Works/)
