@@ -6,6 +6,8 @@
 * [LCD1602-I2C](LCD1602-I2C) LCD 1602 con interface I2C
 * [nRF24L01](nRF24L01) Modulo RF
 * [IR Remote Control](IR Remote Control)
+* [4 x 4 Matrix Keyboard](4x4 Matrix Keyboard)
+* [4 x 4 Matrix Keyboard + 4 Separate Switch + 8 LEDs](4x4 Matrix Keyboard + 4 Separate Switch + 8 LEDs)
 
 
 
